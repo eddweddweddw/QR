@@ -5,7 +5,7 @@
   <title>Redirecting...</title>
   <meta http-equiv="refresh" content="0; url=https://open.spotify.com/album/0PMasrHdpaoIRuHuhHp72O?si=wPhvhi2ARtCeOhmsBreCpA">
   <script>
-    window.location.replace("https://example.com");
+    window.location.replace("https://open.spotify.com/album/0PMasrHdpaoIRuHuhHp72O?si=QeHjQ4-bTXKq6D-Ybcs4yA");
   </script>
 </head>
 <body>
